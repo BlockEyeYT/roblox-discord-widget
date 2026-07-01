@@ -1,0 +1,36 @@
+{
+  "applicationId": "DiscordBotID",
+  "userId": "DiscordUserID",
+  "widgetBotToken": "BotToken",
+  "robloxUserId": "RobloxID",
+  "pollingEnabled": true,
+  "pollIntervalMs": 300000,
+  "usernameTemplate": "{{username}}",
+  "dynamicFields": [
+    {
+      "name": "friends",
+      "variable": "{{friendsCount}}"
+    },
+    {
+      "name": "followers",
+      "variable": "{{followersCount}}"
+    },
+    {
+      "name": "following",
+      "variable": "{{followingCount}}"
+    },
+    {
+      "name": "joinyear",
+      "variable": "{{joinYear}}"
+    },
+    {
+      "name": "joinago",
+      "variable": "{{joinAgo}}"
+    },
+    {
+      "name": "avatar",
+      "type": 3,
+      "variable": "{{avatarUrl}}"
+    }
+  ]
+}
