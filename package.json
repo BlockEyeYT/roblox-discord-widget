@@ -1,0 +1,10 @@
+{
+  "name": "roblox-widget",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Discord profile widget that displays Roblox stats",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}
